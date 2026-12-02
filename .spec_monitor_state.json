@@ -1,0 +1,65 @@
+{
+  "https://www.ebics.de/de/aktuelles": {
+    "signature": "670860c8490502ad0e40a305af01e5cbf2ec17ca159cf348afdb58a4b8b374cc",
+    "fetched_at": "2026-12-02T12:01:57.936549+00:00",
+    "title": "Aktuelles - EBICS",
+    "etag": "",
+    "last_modified": ""
+  },
+  "https://www.ebics.de/de/ebics-standard": {
+    "signature": "5e3297f0fbf1f6f721b9619f4514261186c2e2049385dcccebbef8074bdb994c",
+    "fetched_at": "2026-12-02T12:01:59.010594+00:00",
+    "title": "EBICS-Standard - EBICS",
+    "etag": "",
+    "last_modified": ""
+  },
+  "https://www.ebics.de/de/ebics-standard/krypto-lifecycle": {
+    "signature": "c1c44d769fbcc85bc70313dd5a87607b9f015401b43a563064e11e6e3ffbb3b6",
+    "fetched_at": "2026-12-02T12:02:00.080221+00:00",
+    "title": "Krypto LifeCycle - EBICS",
+    "etag": "",
+    "last_modified": ""
+  },
+  "https://www.ebics.de/de/datenformate/verabschiedete-change-requests-fuer-die-folgeversion": {
+    "signature": "3d7f308b4bc38242697d0164f6f0072de1ce0e2f0c5862e7f2f3d46d62533494",
+    "fetched_at": "2026-12-02T12:02:01.067033+00:00",
+    "title": "Verabschiedete Change Requests für die Folgeversion - EBICS",
+    "etag": "",
+    "last_modified": ""
+  },
+  "https://www.ebics.de/de/datenformate/ergaenzende-dokumente": {
+    "signature": "cd4dc70c65cddf26860f44eca1992c249d272965c11308fc65e7d441d54e072f",
+    "fetched_at": "2026-12-02T12:02:02.751994+00:00",
+    "title": "Ergänzende Dokumente - EBICS",
+    "etag": "",
+    "last_modified": ""
+  },
+  "https://www.ebics.de/de/datenformate/format-lifecycle": {
+    "signature": "2a1af1edce6c14ae656338f7c34677e15f4396208a359af02de2270e80dc2264",
+    "fetched_at": "2026-12-02T12:02:03.650556+00:00",
+    "title": "Format LifeCycle - EBICS",
+    "etag": "",
+    "last_modified": ""
+  },
+  "https://www.ebics.de/de/datenformate/internationale-datenformate": {
+    "signature": "90ef6de9523e337f59c53e2161be4ada61f068f08f5ce99e677288f7527e8543",
+    "fetched_at": "2026-12-02T12:02:04.878562+00:00",
+    "title": "Internationale Datenformate - EBICS",
+    "etag": "",
+    "last_modified": ""
+  },
+  "https://www.fints.org/de/aktuelles": {
+    "signature": "711e7c64224a6085d45c9181904bcee0b49ce0c4fd1e6a1549b6a8670a357386",
+    "fetched_at": "2026-12-02T12:02:09.168788+00:00",
+    "title": "Aktuelles - FinTS - Financial Transaction Services",
+    "etag": "",
+    "last_modified": ""
+  },
+  "https://www.fints.org/de/spezifikation/aenderungen": {
+    "signature": "c74799318dd413cd1ed24c144294fd7abdd71748111f1820893decc811bb5982",
+    "fetched_at": "2026-12-02T12:02:11.519901+00:00",
+    "title": "Änderungen - FinTS - Financial Transaction Services",
+    "etag": "",
+    "last_modified": ""
+  }
+}
